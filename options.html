@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <title>Obsidian Saver Options</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="options-page flex flex-col">
+    <div class="mb-4">
+        <h2 style="margin: 0; font-size: 18px; border-bottom: 1px solid #374151; padding-bottom: 8px;">Configuration
+        </h2>
+    </div>
+
+    <div class="gap-4 flex flex-col">
+        <div>
+            <label for="vault">Obsidian Vault Name</label>
+            <input type="text" id="vault" placeholder="e.g. MyVault">
+            <div style="font-size: 11px; color: #9ca3af; margin-top: 4px;">
+                Name of your vault as shown in Obsidian.
+            </div>
+        </div>
+
+        <div>
+            <label for="filepath">File Path (Relative to Vault)</label>
+            <input type="text" id="filepath" placeholder="e.g. Inbox/Links.md">
+            <div style="font-size: 11px; color: #9ca3af; margin-top: 4px;">
+                Where links will be appended. File will be created if it doesn't exist.
+            </div>
+        </div>
+
+        <button id="saveSettings" style="margin-top: 8px;">Save Settings</button>
+        <div id="status" class="status-message"></div>
+    </div>
+
+    <script src="options.js"></script>
+</body>
+
+</html>
